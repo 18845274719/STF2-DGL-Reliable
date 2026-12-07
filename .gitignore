@@ -1,0 +1,30 @@
+# Datasets (large, third-party) — download via scripts/ into Data/
+/Data
+
+# Checkpoints and resume files (large binaries)
+/checkpoint
+/checkpoint_formal
+*.pth
+*.resume
+
+# Experiment outputs (regeneratable)
+/exp_results
+/exp_results_formal
+/exp_results_sensitivity
+/saved_loss
+/save_Embedding
+
+# Neighbor-index cache
+/save_near_index
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
